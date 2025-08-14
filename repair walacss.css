@@ -1,0 +1,271 @@
+/* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #f8f8f8;
+  }
+  
+  header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+  }
+  
+  header nav ul li {
+    margin: 0;
+  }
+  
+  header nav ul li a {
+    text-decoration: none;
+    color: #333;
+  }
+  
+  header .cta {
+    background-color: #ff6600;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .hero {
+    background-image: url('hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 5rem 1rem;
+    color: white;
+  }
+  
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero p {
+    font-size: 1.25rem;
+  }
+  
+  .hero .cta {
+    margin-top: 1rem;
+    background-color: #ff6600;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .how-it-works {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  
+  .how-it-works h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .how-it-works .steps {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .how-it-works .step {
+    max-width: 150px;
+  }
+  
+  .how-it-works .step img {
+    width: 100%;
+  }
+  
+  .service-inquiry {
+    padding: 2rem 1rem;
+    background-color: #f8f8f8;
+  }
+  
+  .service-inquiry h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .service-inquiry form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .service-inquiry form label {
+    font-weight: bold;
+  }
+  
+  .service-inquiry form input,
+  .service-inquiry form textarea,
+  .service-inquiry form button {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .repair-shops {
+    padding: 2rem 1rem;
+  }
+  
+  .repair-shops h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .repair-shops .shop-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .repair-shops .shop-profile {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 4px;
+    flex: 1 1 200px;
+  }
+  
+  .chat-area {
+    padding: 2rem 1rem;
+    background-color: #f8f8f8;
+  }
+  
+  .chat-area h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .chat-interface {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .chat-interface .chat-history {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    height: 200px;
+    overflow-y: scroll;
+  }
+  
+  .chat-interface input,
+  .chat-interface button {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .appointment {
+    padding: 2rem 1rem;
+  }
+  
+  .appointment h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .appointment form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .appointment form label {
+    font-weight: bold;
+  }
+  
+  .appointment form input,
+  .appointment form button {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .testimonials {
+    padding: 2rem 1rem;
+    background-color: #f8f8f8;
+  }
+  
+  .testimonials h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .testimonials .reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .testimonials .review {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 4px;
+  }
+  
+  footer {
+    padding: 2rem 1rem;
+    background-color: #333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  footer .quick-links,
+  footer .social-media,
+  footer .contact-info {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  footer a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  footer .newsletter input {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 4px;
+  }
+  
+  footer .newsletter button {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #ff6600;
+    color: white;
+    cursor: pointer;
+  }
+  
